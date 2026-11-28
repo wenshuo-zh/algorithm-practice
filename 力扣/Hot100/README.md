@@ -1,6 +1,6 @@
 # LeetCode Hot100
 
-> 进度：67 / 100 | [返回力扣总览](../README.md)
+> 进度：75 / 100 | [返回力扣总览](../README.md)
 
 本目录用于记录 LeetCode Hot100 题单。Hot100 题解文件直接放在本目录；已解题目计入力扣总数。如果题目同时属于其他算法分类，其他分类 README 只保留交叉索引，不重复计数。
 
@@ -70,11 +70,19 @@
 | [79](https://leetcode.cn/problems/word-search/) | 单词搜索 | 回溯 + 网格 DFS | [题解](79单词搜索.cpp) | 已完成 |
 | [131](https://leetcode.cn/problems/palindrome-partitioning/) | 分割回文串 | 回溯 | [题解](131分割回文串.cpp) | 已完成 |
 | [51](https://leetcode.cn/problems/n-queens/) | N 皇后 | 回溯 | [题解](51N皇后.cpp) | 已完成 |
+| [35](https://leetcode.cn/problems/search-insert-position/) | 搜索插入位置 | 二分查找 | [题解](35搜索插入位置.cpp) | 已完成 |
+| [74](https://leetcode.cn/problems/search-a-2d-matrix/) | 搜索二维矩阵 | 二分查找 | [题解](74搜索二维矩阵.cpp) | 已完成 |
+| [34](https://leetcode.cn/problems/find-first-and-last-position-of-element-in-sorted-array/) | 在排序数组中查找元素的第一个和最后一个位置 | 二分查找 | [题解](34在排序数组中查找元素的第一个和最后一个位置.cpp) | 已完成 |
+| [33](https://leetcode.cn/problems/search-in-rotated-sorted-array/) | 搜索旋转排序数组 | 二分查找 | [题解](33搜索旋转排序数组.cpp) | 已完成 |
+| [153](https://leetcode.cn/problems/find-minimum-in-rotated-sorted-array/) | 寻找旋转排序数组中的最小值 | 二分查找 | [题解](153寻找旋转排序数组中的最小值.cpp) | 已完成 |
+| [4](https://leetcode.cn/problems/median-of-two-sorted-arrays/) | 寻找两个正序数组的中位数 | 二分查找 | [题解](4寻找两个正序数组的中位数.cpp) | 已完成 |
 | [20](https://leetcode.cn/problems/valid-parentheses/) | 有效的括号 | 栈 | [题解](20有效的括号.cpp) | 已完成 |
 | [155](https://leetcode.cn/problems/min-stack/) | 最小栈 | 双栈 | [题解](155最小栈.cpp) | 已完成 |
 | [394](https://leetcode.cn/problems/decode-string/) | 字符串解码 | 双栈 | [题解](394字符串解码.cpp) | 已完成 |
 | [739](https://leetcode.cn/problems/daily-temperatures/) | 每日温度 | 单调栈 | [题解](739每日温度.cpp) | 已完成 |
 | [84](https://leetcode.cn/problems/largest-rectangle-in-histogram/) | 柱状图中最大的矩形 | 单调栈 | [题解](84柱状图中最大的矩形.cpp) | 已完成 |
+| [215](https://leetcode.cn/problems/kth-largest-element-in-an-array/) | 数组中的第 K 个最大元素 | 堆 / 排序 | [题解](215数组中的第K个最大元素.cpp) | 已完成 |
+| [347](https://leetcode.cn/problems/top-k-frequent-elements/) | 前 K 个高频元素 | 小顶堆 | [题解](347前k个高频元素.cpp) | 已完成 |
 
 ## 维护规则
 

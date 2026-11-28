@@ -1,6 +1,6 @@
 # 数组
 
-> 进度：16 | [返回总览](../README.md)
+> 进度：21 | [返回总览](../README.md)
 
 | 题号 | 题目 | 技巧/考点 | 注意点/踩坑 |
 |------|------|-----------|------|
@@ -14,6 +14,11 @@
 | [977](https://leetcode.cn/problems/squares-of-a-sorted-array/) | [有序数组的平方](https://github.com/wenshuo-zh/algorithm-practice/blob/main/力扣/数组/977有序数组的平方.cpp) | 双指针（两端向中间） | - |
 | [59](https://leetcode.cn/problems/spiral-matrix-ii/) | [螺旋矩阵II](https://github.com/wenshuo-zh/algorithm-practice/blob/main/力扣/数组/59螺旋矩阵.cpp) | 模拟（边界收缩 / 按圈，两解） | - |
 | [35](https://leetcode.cn/problems/search-insert-position/) | [搜索插入位置](https://github.com/wenshuo-zh/algorithm-practice/blob/main/力扣/数组/35搜索插入位置.cpp) | 二分查找下界 | 返回首个不小于 target 的位置 |
+| [74](https://leetcode.cn/problems/search-a-2d-matrix/) | [搜索二维矩阵](https://github.com/wenshuo-zh/algorithm-practice/blob/main/力扣/Hot100/74搜索二维矩阵.cpp) | 二分查找 | 二维坐标映射为一维下标 |
+| [34](https://leetcode.cn/problems/find-first-and-last-position-of-element-in-sorted-array/) | [在排序数组中查找元素的第一个和最后一个位置](https://github.com/wenshuo-zh/algorithm-practice/blob/main/力扣/Hot100/34在排序数组中查找元素的第一个和最后一个位置.cpp) | 二分查找边界 | 分别查找首个不小于和首个大于目标的位置 |
+| [33](https://leetcode.cn/problems/search-in-rotated-sorted-array/) | [搜索旋转排序数组](https://github.com/wenshuo-zh/algorithm-practice/blob/main/力扣/Hot100/33搜索旋转排序数组.cpp) | 二分查找 | 判断哪一半有序后缩小区间 |
+| [153](https://leetcode.cn/problems/find-minimum-in-rotated-sorted-array/) | [寻找旋转排序数组中的最小值](https://github.com/wenshuo-zh/algorithm-practice/blob/main/力扣/Hot100/153寻找旋转排序数组中的最小值.cpp) | 二分查找 | 与右边界比较确定最小值所在区间 |
+| [4](https://leetcode.cn/problems/median-of-two-sorted-arrays/) | [寻找两个正序数组的中位数](https://github.com/wenshuo-zh/algorithm-practice/blob/main/力扣/Hot100/4寻找两个正序数组的中位数.cpp) | 二分查找分割线 | 在较短数组上二分分割位置 |
 | [88](https://leetcode.cn/problems/merge-sorted-array/) | [合并两个有序数组](https://github.com/wenshuo-zh/algorithm-practice/blob/main/力扣/数组/88合并两个有序数组.cpp) | 从后向前双指针 | 避免覆盖 nums1 的有效元素 |
 | [48](https://leetcode.cn/problems/rotate-image/) | [旋转图像](https://github.com/wenshuo-zh/algorithm-practice/blob/main/力扣/Hot100/48旋转图像.cpp) | 矩阵转置 + 反转 | 原地完成旋转 |
 | [54](https://leetcode.cn/problems/spiral-matrix/) | [螺旋矩阵](https://github.com/wenshuo-zh/algorithm-practice/blob/main/力扣/Hot100/54螺旋矩阵.cpp) | 模拟 / 收缩边界 | 每次遍历后检查边界是否交错 |
